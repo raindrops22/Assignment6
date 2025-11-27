@@ -1,0 +1,206 @@
+Customer_ID,First_Name,Last_Name,Email,Age,Country,Purchase_Amount,Purchase_Date
+1,Sarah,Ekwueme,nnamanijoy@example.net,,Fiji,48919.28,2025-04-22
+2,,Olawale,qbalogun@example.net,49.0,Georgia,14449.54,2025-05-06
+3,Joshua,Abiola,emmanuelekwueme@example.net,33.0,Sweden,34604.18,2025-07-09
+4,Samuel,Okafor,comfortadeyemi@example.org,59.0,Yemen,3403.17,2025-06-28
+5,Stephen,Eze,graceibrahim@example.org,46.0,Brazil,25339.64,2025-06-16
+6,Grace,Chukwu,ogunleyejoseph@example.org,23.0,Slovenia,15023.51,2025-04-16
+7,Emmanuel,Okonkwo,,43.0,Cameroon,30746.18,2025-05-24
+8,,,michaelchukwu@example.org,37.0,Azerbaijan,32194.28,2025-03-09
+9,Mark,Abiola,hakinwale@example.net,41.0,Timor-Leste,34210.46,2025-01-15
+10,,Abiola,nnamanipaul@example.com,51.0,Niue,33299.9,2025-01-09
+11,Blessing,Ekwueme,obijames@example.net,65.0,Iran,31784.16,2024-12-31
+12,Elizabeth,Ojo,qabiola@example.net,40.0,Brazil,32670.69,2025-03-13
+13,,Balogun,nnamanijoshua@example.com,35.0,Wallis and Futuna,22600.34,2025-08-28
+14,Philip,Oshodi,angela67@example.org,32.0,Libyan Arab Jamahiriya,36885.63,2024-11-30
+15,Peter,Okonkwo,chukwuesther@example.com,30.0,Venezuela,,2025-02-18
+16,Cornelius,Ekwueme,,65.0,Senegal,37626.56,2024-12-10
+17,Peace,Chukwu,johnobasanjo@example.net,66.0,Guernsey,,2025-03-16
+18,Michael,Akinwale,nnamanivictoria@example.com,30.0,Taiwan,,2025-03-26
+19,Mark,Akinwale,joseph02@example.com,48.0,Gambia,48602.99,2025-08-27
+20,,Abiola,,55.0,Christmas Island,45760.86,2025-05-09
+21,Blessing,Balogun,adeyemielizabeth@example.net,51.0,Costa Rica,13591.53,2025-03-11
+22,Samuel,Okonkwo,balogunpeter@example.net,24.0,Lao People's Democratic Republic,24610.54,2025-06-23
+23,Cornelius,Ibrahim,joshuaekwueme@example.com,36.0,Grenada,37581.41,2025-05-08
+24,Emmanuel,Akinwale,joshuaoyekan@example.com,29.0,Turkey,6643.32,2025-07-11
+25,Esther,,ooyekan@example.com,63.0,Angola,7897.09,2025-07-07
+26,Daniel,Eze,paul60@example.net,35.0,Vanuatu,43146.89,2025-08-06
+27,,Obasanjo,comfort48@example.com,,Montserrat,49017.17,2025-09-10
+28,,Ibrahim,,,Oman,40424.79,2025-04-26
+29,Michael,Ekwueme,uokonkwo@example.net,26.0,Christmas Island,39743.42,2025-02-08
+30,Joy,Oyekan,okaforgrace@example.com,66.0,Burkina Faso,,2025-08-23
+31,Paul,,,18.0,Jamaica,23284.52,2025-05-10
+32,Emmanuel,Obi,okonkwocharity@example.org,48.0,Gambia,33944.7,2025-07-08
+33,Joy,Ekwueme,adetokunbosarah@example.net,39.0,Vietnam,41298.45,2025-02-12
+34,Juliet,Adeyemi,gloria42@example.net,21.0,Saint Barthelemy,6308.96,2024-11-27
+35,Gabriel,Uche,tnnamani@example.net,48.0,Saudi Arabia,2226.21,2025-05-07
+36,Sarah,Uche,,22.0,Panama,28508.96,2025-01-09
+37,Nathaniel,Ekwueme,uchevictoria@example.net,22.0,Moldova,11846.99,2025-03-20
+38,Faith,Uche,comfort90@example.com,61.0,Guinea-Bissau,,2025-07-09
+39,Esther,Ibrahim,ezenathaniel@example.net,,Finland,45559.99,2024-12-06
+40,Blessing,Akinwale,zakinwale@example.org,54.0,Uzbekistan,21006.5,2025-03-26
+41,Michael,Ekwueme,hadeyemi@example.net,23.0,Kuwait,,2025-11-19
+42,,Abiola,simon98@example.org,25.0,Sri Lanka,15913.86,2025-11-03
+43,Philip,Ogunleye,akinwalesamuel@example.org,44.0,Nauru,5762.41,2025-05-05
+44,Daniel,Oshodi,olawaleelizabeth@example.com,68.0,Aruba,7647.54,2024-11-28
+45,,Obasanjo,saraheze@example.net,67.0,Faroe Islands,33853.82,2025-11-03
+46,Ruth,Balogun,ojomichael@example.net,46.0,Luxembourg,47352.73,2025-03-27
+47,John,Nnamani,olawalemichael@example.com,37.0,Saint Pierre and Miquelon,37371.18,2024-12-28
+48,James,Nnamani,paulabiola@example.net,45.0,Russian Federation,,2025-11-13
+49,Blessing,Eze,julietbalogun@example.net,57.0,Svalbard & Jan Mayen Islands,5852.06,2025-09-20
+50,Gabriel,Balogun,obipeace@example.org,,Malta,20997.68,2025-04-10
+51,Patience,Oyekan,cogunleye@example.net,24.0,Heard Island and McDonald Islands,2603.1,2025-07-09
+52,Stephen,Obi,nathaniel79@example.com,31.0,Kiribati,22725.77,2025-05-18
+53,Benjamin,,james72@example.org,34.0,Jamaica,42917.06,2025-01-26
+54,Victoria,Oshodi,fokonkwo@example.org,28.0,Pitcairn Islands,,2025-01-27
+55,Sarah,Nnamani,samuelibrahim@example.com,53.0,Norfolk Island,27678.83,2025-05-22
+56,Victoria,Adetokunbo,jabiola@example.net,,Marshall Islands,18575.02,2024-12-18
+57,David,,abiolacomfort@example.com,,Bahamas,10300.62,2025-04-01
+58,Hope,Olawale,uibrahim@example.com,56.0,Benin,,2024-12-20
+59,Juliet,Ojo,togunleye@example.org,20.0,New Zealand,23281.15,2025-08-07
+60,Joy,Abiola,agnes63@example.org,63.0,Saint Barthelemy,32443.52,2025-04-03
+61,Elizabeth,Oyekan,,47.0,Reunion,2046.52,2025-09-20
+62,Mark,Ogunleye,oshodimark@example.org,,Barbados,12934.88,2025-07-07
+63,James,Okafor,ojogabriel@example.net,34.0,Singapore,,2025-04-15
+64,Sarah,Uche,andrewobasanjo@example.net,58.0,Chile,4361.9,2025-04-02
+65,Peace,Ogunleye,balogunmary@example.org,69.0,Lebanon,11150.71,2025-04-04
+66,Comfort,Adeyemi,,45.0,United Arab Emirates,43615.08,2025-05-15
+67,Faith,Chukwu,ookonkwo@example.org,32.0,Sao Tome and Principe,8230.15,2025-11-07
+68,,Adetokunbo,rokonkwo@example.com,35.0,Singapore,1138.94,2025-11-03
+69,Philip,Eze,patiencechukwu@example.com,22.0,Haiti,8089.71,2025-10-31
+70,Mary,,,,Saudi Arabia,,2025-01-03
+71,Simon,Akinwale,nnamanicharity@example.com,56.0,Northern Mariana Islands,9550.36,2025-02-05
+72,Joseph,Oyekan,ibrahimandrew@example.org,54.0,Saint Vincent and the Grenadines,2263.23,2025-01-23
+73,Gabriel,Ekwueme,snnamani@example.org,46.0,Burundi,,2025-01-02
+74,Peace,Abiola,oshodijoshua@example.org,62.0,Cuba,12658.65,2025-02-05
+75,Patience,Oshodi,chukwuhope@example.com,43.0,Namibia,9538.06,2025-07-26
+76,Mark,Uche,robi@example.org,50.0,Bangladesh,,2025-03-01
+77,Philip,Nnamani,ychukwu@example.org,46.0,Cuba,26778.19,2025-09-08
+78,Peter,Ogunleye,nnamanidavid@example.com,,Fiji,24336.05,2025-11-08
+79,Grace,Chukwu,victoriaabiola@example.net,,Lao People's Democratic Republic,26148.66,2025-07-06
+80,Benjamin,Abiola,akinwaledeborah@example.com,38.0,Brunei Darussalam,,2025-03-30
+81,Stephen,Oyekan,dadetokunbo@example.net,19.0,French Polynesia,47325.37,2025-08-21
+82,Michael,Adetokunbo,,,Guinea,,2025-01-06
+83,Ruth,Obasanjo,blessing57@example.org,54.0,Sri Lanka,43482.06,2025-09-13
+84,Joy,Chukwu,adeyemiandrew@example.org,19.0,Heard Island and McDonald Islands,23444.08,2025-08-26
+85,Victoria,Eze,fadeyemi@example.org,61.0,French Guiana,3980.44,2025-01-16
+86,Juliet,Okafor,abiolavictoria@example.net,54.0,Algeria,20679.25,2025-01-07
+87,Juliet,Adetokunbo,estheroyekan@example.com,,India,25023.17,2025-05-10
+88,Faith,,cokonkwo@example.com,48.0,Aruba,4601.05,2025-02-07
+89,,Chukwu,ruth09@example.com,46.0,Iraq,,2025-05-04
+90,,Ibrahim,ruth23@example.net,29.0,Montenegro,4218.43,2024-12-14
+91,Angela,,oyekancomfort@example.org,45.0,Saint Helena,32020.76,2025-02-13
+92,Ruth,Ojo,philip55@example.net,49.0,French Southern Territories,16934.09,2025-06-20
+93,Deborah,Abiola,michaeladeyemi@example.net,48.0,Thailand,26997.29,2025-01-26
+94,Deborah,Obi,,39.0,Botswana,30665.91,2024-11-25
+95,,Olawale,okonkwoemmanuel@example.net,24.0,Jamaica,,2025-08-28
+96,Mary,Okonkwo,patienceekwueme@example.com,39.0,Zimbabwe,42786.84,2024-11-22
+97,Daniel,Oyekan,peterolawale@example.com,49.0,Christmas Island,38679.17,2025-06-01
+98,Nathaniel,,angela67@example.net,43.0,South Georgia and the South Sandwich Islands,11536.13,2025-07-14
+99,Paul,,samuel92@example.org,53.0,Timor-Leste,12196.19,2025-09-17
+100,Elizabeth,Ogunleye,,,Anguilla,23221.45,2025-07-12
+101,,Obasanjo,balogungrace@example.net,,Albania,5659.21,2025-05-19
+102,Mary,Oshodi,,25.0,Honduras,33590.29,2025-07-02
+103,Paul,Balogun,nathanielokafor@example.net,43.0,Brazil,8479.31,2025-06-16
+104,Grace,Adeyemi,ibrahimdaniel@example.net,70.0,Lao People's Democratic Republic,4289.53,2025-05-24
+105,Benjamin,Akinwale,,60.0,Croatia,5568.27,2025-07-08
+106,Gloria,Adetokunbo,davidabiola@example.com,47.0,Tuvalu,,2025-09-19
+107,Joshua,Akinwale,,30.0,Rwanda,40776.69,2024-11-25
+108,Andrew,Abiola,chukwuruth@example.org,57.0,Guernsey,29736.79,2025-03-15
+109,Faith,Okafor,,58.0,Niger,17152.65,2025-06-09
+110,Mark,Ojo,akinwalehope@example.com,21.0,Estonia,,2025-02-24
+111,Angela,Ojo,agnes26@example.com,53.0,Bermuda,33601.69,2025-02-04
+112,Sarah,Ojo,oyekanjoy@example.net,36.0,Syrian Arab Republic,43536.52,2025-07-04
+113,Stephen,Chukwu,akinwaleesther@example.org,62.0,Guernsey,48451.53,2025-07-12
+114,Nathaniel,Oshodi,chukwudaniel@example.org,19.0,Korea,18230.66,2025-04-11
+115,Faith,Balogun,esther69@example.com,56.0,Afghanistan,11424.2,2025-04-26
+116,Gabriel,Balogun,charityakinwale@example.com,63.0,Macao,11988.0,2024-11-21
+117,Ruth,Chukwu,adetokunbocomfort@example.net,53.0,Belize,,2025-04-10
+118,Samuel,Oshodi,,,Burundi,19010.49,2024-12-04
+119,Patience,Oshodi,,32.0,Yemen,29130.9,2025-10-08
+120,Esther,Oyekan,lokonkwo@example.org,25.0,Uzbekistan,42412.6,2025-09-07
+121,Hope,Uche,maryabiola@example.com,25.0,Benin,41102.92,2025-11-17
+122,John,Ekwueme,philipokafor@example.org,27.0,Saudi Arabia,32492.26,2025-07-05
+123,Stephen,Oshodi,gloriaabiola@example.net,63.0,Saint Martin,,2025-08-14
+124,Benjamin,Obasanjo,adeyemijames@example.org,63.0,Andorra,41643.58,2025-03-03
+125,,,pogunleye@example.org,48.0,Ghana,9840.39,2024-12-29
+126,Simon,Obasanjo,mary00@example.org,33.0,Wallis and Futuna,16140.25,2025-02-03
+127,,Nnamani,andrew10@example.com,27.0,Congo,1299.18,2025-03-31
+128,Comfort,Adeyemi,elizabeth13@example.net,56.0,Papua New Guinea,28749.73,2025-05-22
+129,Sarah,Oshodi,,26.0,Malawi,7951.86,2025-09-07
+130,Andrew,Oshodi,wokafor@example.net,35.0,Bolivia,2502.2,2025-02-24
+131,Gabriel,Ojo,,44.0,Vietnam,11541.51,2025-05-22
+132,,Okafor,abiolacornelius@example.net,68.0,Greenland,17703.9,2025-01-29
+133,Victoria,Olawale,hopeobasanjo@example.net,70.0,Kenya,36358.2,2025-05-23
+134,Simon,Abiola,corneliusokonkwo@example.org,,Guam,28812.08,2025-02-04
+135,,Okonkwo,fakinwale@example.com,55.0,Falkland Islands (Malvinas),,2025-10-21
+136,Andrew,Ekwueme,uuche@example.org,60.0,Zambia,,2025-05-19
+137,,Adeyemi,jamesobasanjo@example.org,27.0,Bangladesh,,2025-01-19
+138,Joseph,Okafor,dadetokunbo@example.com,48.0,Sri Lanka,34024.47,2025-05-07
+139,Victoria,Eze,yeze@example.org,53.0,Philippines,33435.0,2025-05-22
+140,James,Ibrahim,,42.0,Djibouti,22660.17,2025-01-09
+141,Angela,Okonkwo,blessing06@example.org,38.0,Switzerland,37992.21,2025-09-22
+142,Benjamin,Ojo,blessingoyekan@example.org,62.0,Pakistan,,2025-09-03
+143,Joseph,,,42.0,Tonga,14879.08,2025-06-15
+144,Grace,Adeyemi,,67.0,Heard Island and McDonald Islands,24845.0,2025-10-14
+145,Patience,Chukwu,michael66@example.net,38.0,American Samoa,3225.45,2024-11-30
+146,Simon,Oshodi,grace38@example.com,63.0,French Polynesia,30366.92,2025-06-05
+147,Stephen,Olawale,oyekanruth@example.net,42.0,Svalbard & Jan Mayen Islands,,2025-08-19
+148,Angela,Balogun,oshodidavid@example.org,60.0,Cocos (Keeling) Islands,11350.46,2025-02-11
+149,Mary,Olawale,comfort44@example.com,59.0,Sao Tome and Principe,,2025-01-18
+150,Cornelius,Obasanjo,,49.0,Anguilla,17078.0,2025-04-08
+151,David,Okonkwo,obasanjosimon@example.net,26.0,Trinidad and Tobago,,2025-09-03
+152,Cornelius,Uche,ruthobi@example.org,55.0,Nepal,9609.05,2025-05-07
+153,David,Uche,,24.0,Slovenia,35479.89,2025-10-17
+154,Nathaniel,Balogun,angelannamani@example.com,46.0,Turkmenistan,41834.36,2025-11-17
+155,Joy,Oyekan,angela94@example.org,,Martinique,4531.7,2025-04-04
+156,Ruth,Oyekan,ogunleyepaul@example.com,18.0,Jersey,3072.81,2025-09-15
+157,Deborah,Oyekan,,44.0,Reunion,,2025-02-24
+158,Peace,Akinwale,chukwuhope@example.net,27.0,San Marino,43243.39,2025-09-03
+159,Gloria,Obi,obiangela@example.com,,Myanmar,29096.58,2025-03-30
+160,Peace,Chukwu,estherchukwu@example.com,34.0,Ukraine,21467.0,2024-12-25
+161,,Okafor,nathanielogunleye@example.net,62.0,Guam,,2025-02-01
+162,Angela,Oyekan,andrewoyekan@example.com,23.0,Algeria,,2025-01-09
+163,Paul,Adeyemi,obisamuel@example.com,61.0,Monaco,40264.79,2025-03-06
+164,Sarah,Ojo,obasanjodeborah@example.org,42.0,Guatemala,41769.27,2025-11-01
+165,Daniel,Nnamani,okaforstephen@example.net,58.0,Sweden,5318.36,2025-06-30
+166,,Adetokunbo,chukwupeace@example.org,66.0,North Macedonia,12922.51,2025-08-03
+167,Paul,Nnamani,,52.0,Vanuatu,26674.16,2024-11-23
+168,John,Obi,daniel13@example.net,,Macao,16203.45,2025-06-06
+169,Benjamin,,simonokonkwo@example.net,,Turks and Caicos Islands,17320.36,2025-05-11
+170,Cornelius,Akinwale,obidaniel@example.org,36.0,Dominican Republic,,2025-09-09
+171,Sarah,Balogun,philiposhodi@example.org,65.0,Bhutan,6587.31,2025-07-30
+172,Paul,Balogun,comfort93@example.org,,Mauritius,45390.21,2025-05-20
+173,Elizabeth,Obi,philipeze@example.org,66.0,Congo,36641.58,2025-03-06
+174,Ruth,Ekwueme,angela90@example.com,24.0,Guinea,40936.81,2025-09-08
+175,Daniel,Balogun,balogunblessing@example.com,62.0,Guadeloupe,8175.77,2025-10-03
+176,Philip,,jolawale@example.com,19.0,Sao Tome and Principe,,2025-06-01
+177,,Uche,graceakinwale@example.com,,Indonesia,38250.55,2025-10-09
+178,Michael,Balogun,uchejoshua@example.net,36.0,France,9680.16,2025-04-01
+179,Angela,Okonkwo,paul65@example.net,45.0,Korea,25211.73,2024-12-21
+180,Philip,Nnamani,simonuche@example.org,51.0,North Macedonia,38233.98,2025-11-09
+181,Peace,Eze,wibrahim@example.org,61.0,Fiji,46283.56,2025-01-01
+182,Joshua,Akinwale,adeyemiagnes@example.com,28.0,British Indian Ocean Territory (Chagos Archipelago),32129.62,2025-06-21
+183,James,Eze,xuche@example.com,57.0,Lebanon,43348.1,2024-11-20
+184,,Adeyemi,,57.0,Colombia,8396.91,2025-07-04
+185,Faith,Adeyemi,oshodipatience@example.org,49.0,Grenada,,2025-07-14
+186,Sarah,Akinwale,philipadeyemi@example.com,27.0,Brazil,15838.2,2025-04-02
+187,Cornelius,Oyekan,obiesther@example.net,58.0,Mauritania,3752.43,2025-04-27
+188,Daniel,Oyekan,yeze@example.net,34.0,Pitcairn Islands,16209.98,2025-01-04
+189,Mark,Ojo,blessing10@example.com,69.0,United States Virgin Islands,3787.61,2025-05-10
+190,Benjamin,Olawale,,36.0,Costa Rica,4759.82,2025-06-23
+191,Charity,Ogunleye,zolawale@example.com,28.0,Bouvet Island (Bouvetoya),42909.38,2025-04-30
+192,Daniel,Obi,johnolawale@example.net,,Ethiopia,25846.32,2025-10-24
+193,John,Ogunleye,jchukwu@example.org,55.0,Bermuda,28161.5,2025-05-22
+194,Cornelius,Akinwale,johnobi@example.net,45.0,Cameroon,44897.96,2025-01-29
+195,Mark,,gabrielabiola@example.org,47.0,Congo,40680.98,2025-01-06
+196,Mary,Ekwueme,danielogunleye@example.com,30.0,Norway,16754.81,2025-05-01
+197,Grace,Uche,xakinwale@example.net,48.0,Eritrea,8392.19,2025-02-14
+198,,Nnamani,balogundeborah@example.net,42.0,Egypt,,2025-01-27
+199,Patience,Olawale,,54.0,Lebanon,,2025-11-07
+200,Joy,Eze,gabriel22@example.com,62.0,Norfolk Island,17828.45,2024-12-17
+96,Mary,Okonkwo,patienceekwueme@example.com,39.0,Zimbabwe,42786.84,2024-11-22
+16,Cornelius,Ekwueme,,65.0,Senegal,37626.56,2024-12-10
+31,Paul,,,18.0,Jamaica,23284.52,2025-05-10
+159,Gloria,Obi,obiangela@example.com,,Myanmar,29096.58,2025-03-30
+129,Sarah,Oshodi,,26.0,Malawi,7951.86,2025-09-07
